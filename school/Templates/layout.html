@@ -59,11 +59,37 @@
 </div>
 <div>
     {% block content%}
-    {% endblock content%}
 </div>
 <div class = "footer-bar">
     <p style = "text-align:center;">copyrights@Purushotham</p>
 </div>
-
+<div>
+    <table class = "table">
+        <thead class = "thead-blue">
+            <tr>
+                <th scope = "col">stu_name</th>
+                <th scope = "col">stu_fname</th>
+                <th scope = "col">stu_age</th>
+                <th scope = "col">stu_fees</th>
+                <th scope = "col">stu_dob</th>
+                <th scope = "col">stu_email</th>
+            </tr>
+        </thead>
+    <tbody>
+        {% for data in data %}
+        <tr>
+            <td>{{data.stu_name}}</td>
+            <td>{{data.stu_fname}}</td>
+            <td>{{data.stu_age}}</td>
+            <td>{{data.stu_fees}}</td>
+            <td>{{data.stu_dob}}</td>
+            <td>{{data.stu_email}}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+</div>
 </body>
 </html>
+{% endblock content %}
+

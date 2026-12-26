@@ -10,9 +10,8 @@ class Admissions(models.Model):
     stu_fees = models.DecimalField(max_digits=10,decimal_places=2)
     stu_dob = models.DateField()
     stu_email = models.EmailField()
-    def __str__(self):
-        return Admissions
-    class Meta():
-        verbose_name = "Admission"
-        verbose_name_plural = "Admissions"
+    
+class Meta():
+    verbose_name = "Admission"
+    verbose_name_plural = "Admissions"
         
