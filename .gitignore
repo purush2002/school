@@ -1,6 +1,2 @@
-_pycache_/
-Lib/
-Include/
-Scripts/
-manage.py
-pyvenv.cfg
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
